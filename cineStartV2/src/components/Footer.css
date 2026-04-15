@@ -1,0 +1,178 @@
+.footer {
+  background-color: #1a1a1a; /* Fondo oscuro estratégico para resaltar el logo */
+  color: #fff;
+  padding: 60px 0 20px 0;
+  width: 100%;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr 2fr; /* Más espacio para la suscripción */
+  gap: 40px;
+}
+
+.footer-section h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fec600; /* Amarillo CineStar para títulos */
+  white-space: nowrap;
+}
+
+.footer-logo {
+  max-width: 200px;
+  height: auto;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2)); /* Brillo sutil */
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.categories-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.categories-section ul li {
+  margin-bottom: 12px;
+}
+
+.categories-section ul li a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.categories-section ul li a:hover {
+  color: #fec600;
+}
+
+.social-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #fec600;
+  color: #000;
+  transform: translateY(-3px);
+}
+
+.subscription-text {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.subscription-form {
+  display: flex;
+  width: 100%;
+  max-width: 500px; /* Mucho más largo para que el placeholder se note */
+  background: #fff;
+  padding: 3px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+}
+
+.subscription-form input {
+  flex-grow: 1;
+  border: none;
+  padding: 14px 18px; /* Más espacio interno */
+  font-size: 15px; /* Texto un poco más grande */
+  outline: none;
+  background: #fff;
+  color: #333;
+  width: 100%; /* Asegurar que use el espacio */
+}
+
+.subscription-form input::placeholder {
+  color: #777; /* Color más oscuro para que sea bien visible */
+}
+
+.subscription-form button {
+  background-color: #d10000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin: 2px;
+}
+
+.subscription-form button:hover {
+  background-color: #ff0000;
+}
+
+.footer-bottom {
+  max-width: 1400px;
+  margin: 40px auto 0 auto;
+  padding: 20px 40px 0 40px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+  
+  .footer-section {
+    text-align: center;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+}
